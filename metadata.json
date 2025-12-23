@@ -1,0 +1,7 @@
+{
+  "name": "Annalimpa Lavanderia - Brasília",
+  "description": "Site moderno e responsivo para a Annalimpa Lavanderia, a mais completa lavanderia delivery de Brasília.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
